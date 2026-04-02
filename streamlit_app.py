@@ -490,8 +490,8 @@ if page == "Getting Started":
     st.info("""
     ### What is the purpose of this tool?
 
-    This tool was originally developed to help [the Gates Foundation benchmark efficiency gains from its education 
-    research and development (R&D) infrastructure investment portfolio](https://docs.google.com/document/d/10SAuq5ehseCakbgpDwVp3XgPJMwS5v21NpnrI0Jjh20/edit?tab=t.0). These investments aimed to make education 
+    This tool was originally developed as a framework to [benchmark efficiency gains for education 
+    research and development (R&D) infrastructure investments](https://docs.google.com/document/d/10SAuq5ehseCakbgpDwVp3XgPJMwS5v21NpnrI0Jjh20/edit?tab=t.0). These investments are aimed at making education 
     research faster, more cost-effective and more scalable. 
 
     This tool presents a framework to estimate potential efficiency gains–defined as time and cost savings–and the 
